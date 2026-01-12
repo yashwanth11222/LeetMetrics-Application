@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(128, 81, 130);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main-container{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    background-color: rgb(86, 80, 80);
+    padding: 2%;
+    width: 50%;
+    max-width: 600px;
+    position: relative;
+    height: auto;
+    overflow: auto;
+}
+/* @media screen and (max-height:851px),(max-width:270px) {
+    .main-container{
+        height: auto;
+        padding: 0.5%;
+    }
+    .circle{
+        border-radius: auto;
+    }
+    .card{
+        height: auto;
+        width: auto;
+    }
+    
+} */
+.user-container{
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+.user-input{
+    display: flex;
+    justify-content: space-between;
+}
+#uname{
+    width: 80%;
+    padding: 0.4rem;
+    border-radius: 5px;
+}
+#search{
+    padding: 0.4rem;
+    border-radius: 5px;
+}
+.circle{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    border: 5px solid rgb(3, 111, 11);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: conic-gradient(rgb(2, 250, 2) var(--progress-degree,0%),rgb(55, 51, 51) 0%);
+}
+.progress{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#card{
+    background-color: darkgray;
+    color: black;
+    height: 70px;
+    width: 200px;
+    font-size: large;
+    padding: 2%;
+    margin: 2%;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.stats-container{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.stat-card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
